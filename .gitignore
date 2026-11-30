@@ -1,0 +1,12 @@
+﻿# 运行时产物
+cards/
+out/
+fonts/
+*.ttf
+*.otf
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+__pycache__/
+node_modules/
